@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.js
+*.d.ts
+mutation-report.json
+test-results/
